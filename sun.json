@@ -1,0 +1,382 @@
+{
+  "id": "sun-demiurgently",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@demiurgently Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_8cda9906191c",
+    "display_name": "demiurgently",
+    "user_id": "@demiurgently",
+    "description": "Community Archive-derived proof-of-search sun for @demiurgently.",
+    "document_count": 2367,
+    "word_count": 39998,
+    "active_days": 699,
+    "emissions": [
+      "Good",
+      "Think",
+      "Don",
+      "Too",
+      "Really",
+      "Thank"
+    ],
+    "generated_at": "2026-06-27T15:52:41.976326+00:00",
+    "color": "#f59e0b",
+    "mass": 10.597
+  },
+  "planets": [
+    {
+      "id": "planet_611fa93e91f0",
+      "name": "Good",
+      "summary": "Archive cluster around good: 2005 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "love",
+        "should",
+        "know",
+        "work"
+      ],
+      "artifacts": [
+        {
+          "id": "art_c40d789a39b5",
+          "title": "Good receipt from 2024-06-06",
+          "excerpt": "life is all about the 30-40 minutes you spend being goofy with someone you love before bedtime",
+          "source_document_id": "1798618175485129004",
+          "timestamp": "2024-06-06T07:29:24+00:00",
+          "url": "https://x.com/demiurgently/status/1798618175485129004",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, love, should, know."
+        },
+        {
+          "id": "art_8c349bc26748",
+          "title": "Good receipt from 2024-08-03",
+          "excerpt": "6 year old me when asked what my life would be like in 20 years https://t.co/fnKup0l4aF",
+          "source_document_id": "1819727569421230508",
+          "timestamp": "2024-08-03T13:30:36+00:00",
+          "url": "https://x.com/demiurgently/status/1819727569421230508",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, love, should, know."
+        },
+        {
+          "id": "art_1b4fda4d6fdd",
+          "title": "Good receipt from 2022-12-19",
+          "excerpt": "my ducks? in a row. ordered. disciplined. behaving predictably.\nyour ducks? scattered. in disarray. waddling aimlessly. desperate for a leader to impose structure.\n\npathetic.",
+          "source_document_id": "1604905361105977352",
+          "timestamp": "2022-12-19T18:23:50+00:00",
+          "url": "https://x.com/demiurgently/status/1604905361105977352",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, love, should, know."
+        },
+        {
+          "id": "art_bec19b35fed1",
+          "title": "Good receipt from 2023-09-13",
+          "excerpt": "if that’s ur girl then why did my email find her well",
+          "source_document_id": "1702106942045356408",
+          "timestamp": "2023-09-13T23:48:13+00:00",
+          "url": "https://x.com/demiurgently/status/1702106942045356408",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, love, should, know."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_90fd7ac9f5f2",
+      "proof_score": 1,
+      "mass": 31.085,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_15f6b3d89586",
+      "name": "Think",
+      "summary": "Archive cluster around think: 104 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "don",
+        "something",
+        "most",
+        "might"
+      ],
+      "artifacts": [
+        {
+          "id": "art_b60fe0920208",
+          "title": "Think receipt from 2024-08-11",
+          "excerpt": "reading this on the train and gasping periodically so everyone knows i think the color combinations are audacious yet tasteful https://t.co/NIPfWe8ZmV",
+          "source_document_id": "1822478345935704215",
+          "timestamp": "2024-08-11T03:41:12+00:00",
+          "url": "https://x.com/demiurgently/status/1822478345935704215",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, something, most."
+        },
+        {
+          "id": "art_4edee5faea05",
+          "title": "Think receipt from 2024-09-03",
+          "excerpt": "feels like a “yes but not in the direction you think” https://t.co/WRdycValjs",
+          "source_document_id": "1831109846663668107",
+          "timestamp": "2024-09-03T23:19:42+00:00",
+          "url": "https://x.com/demiurgently/status/1831109846663668107",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, something, most."
+        },
+        {
+          "id": "art_686ed3f29c95",
+          "title": "Think receipt from 2024-09-05",
+          "excerpt": "@VVBellerose I think deflation since the laugh purchasing power of jokes increases over time",
+          "source_document_id": "1831656648076653004",
+          "timestamp": "2024-09-05T11:32:30+00:00",
+          "url": "https://x.com/demiurgently/status/1831656648076653004",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, something, most."
+        },
+        {
+          "id": "art_95fa97984b25",
+          "title": "Think receipt from 2023-12-17",
+          "excerpt": "if you notice that some of the most cutthroat companies in the world employ thousands of highly paid professionals and conclude that they’re “useless” i think you have an unserious view of how the world works https://t.co/0u6VddCHbz",
+          "source_document_id": "1736262890095575365",
+          "timestamp": "2023-12-17T05:51:45+00:00",
+          "url": "https://x.com/demiurgently/status/1736262890095575365",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, something, most."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_16f2ab6cb1f6",
+      "proof_score": 0.815,
+      "mass": 24.129,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_6751332d9684",
+      "name": "Don",
+      "summary": "Archive cluster around don: 73 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "don",
+        "know",
+        "want",
+        "something",
+        "life"
+      ],
+      "artifacts": [
+        {
+          "id": "art_e7649ea5df34",
+          "title": "Don receipt from 2024-08-29",
+          "excerpt": "“my child and I need to leave the house in the next 7 mins or I’m fired” is an enormous burden, adds a ton of friction to parenting and it makes sense that people who don’t have control over their schedules have fewer kids, who tend to blow up schedules",
+          "source_document_id": "1829160161078128956",
+          "timestamp": "2024-08-29T14:12:21+00:00",
+          "url": "https://x.com/demiurgently/status/1829160161078128956",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, something."
+        },
+        {
+          "id": "art_45771d0a888e",
+          "title": "Don receipt from 2023-12-21",
+          "excerpt": "@FourthWaver i meant to add them in but ran out of space 😭 i miss hearing the constant \"people don't actually speak like this btw\"",
+          "source_document_id": "1737958528751431790",
+          "timestamp": "2023-12-21T22:09:37+00:00",
+          "url": "https://x.com/demiurgently/status/1737958528751431790",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, something."
+        },
+        {
+          "id": "art_1d759baadc39",
+          "title": "Don receipt from 2023-06-04",
+          "excerpt": "- unhappy if i spend 100% of my weekend socializing\n- unhappy if i don't spend 100% of my weekend socializing\n\nwhat gives",
+          "source_document_id": "1665400511439290369",
+          "timestamp": "2023-06-04T16:49:58+00:00",
+          "url": "https://x.com/demiurgently/status/1665400511439290369",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, something."
+        },
+        {
+          "id": "art_ff45b2c3c79e",
+          "title": "Don receipt from 2024-08-26",
+          "excerpt": "i am a woman of contradictions &amp; i am having a hard time shelling up $200 for a textbook i don't know if i'll like\nhttps://t.co/kZdt8f9ZwS",
+          "source_document_id": "1828064124439322853",
+          "timestamp": "2024-08-26T13:37:05+00:00",
+          "url": "https://x.com/demiurgently/status/1828064124439322853",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, something."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_18a9f9e89940",
+      "proof_score": 0.78,
+      "mass": 22.804,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_a7c56ef3342e",
+      "name": "Too",
+      "summary": "Archive cluster around too: 62 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "too",
+        "other",
+        "live",
+        "time",
+        "need"
+      ],
+      "artifacts": [
+        {
+          "id": "art_1060b77e7c40",
+          "title": "Too receipt from 2024-01-31",
+          "excerpt": "if i were a girl computer and i heard a boy computer’s fan turn on bc he got too hot that would be such an ick…",
+          "source_document_id": "1752781402523754584",
+          "timestamp": "2024-01-31T19:50:26+00:00",
+          "url": "https://x.com/demiurgently/status/1752781402523754584",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: too, other, live, time."
+        },
+        {
+          "id": "art_802eb549b354",
+          "title": "Too receipt from 2022-11-06",
+          "excerpt": "mastodon is too discord-coded for me to take it seriously. i need to believe there will be other women on the platform in order to sign up",
+          "source_document_id": "1589099381789437952",
+          "timestamp": "2022-11-06T03:36:31+00:00",
+          "url": "https://x.com/demiurgently/status/1589099381789437952",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: too, other, live, time."
+        },
+        {
+          "id": "art_ad720f4e20e4",
+          "title": "Too receipt from 2023-10-29",
+          "excerpt": "tradwifing too close to the sun i fear. baste and redpilled https://t.co/ECFxJYDZ34",
+          "source_document_id": "1718745162677948757",
+          "timestamp": "2023-10-29T21:42:34+00:00",
+          "url": "https://x.com/demiurgently/status/1718745162677948757",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: too, other, live, time."
+        },
+        {
+          "id": "art_dad87dbc89cb",
+          "title": "Too receipt from 2024-03-11",
+          "excerpt": "dealt with intense family issues this weekend and realized i'm conditioned to expect life to play out like a movie: a big denouement, everyone cries but laughs too, hopeful exit music swells\n\nnothing like that happened, my brain is confused about why the credits aren't rolling",
+          "source_document_id": "1767279212321198361",
+          "timestamp": "2024-03-11T19:59:33+00:00",
+          "url": "https://x.com/demiurgently/status/1767279212321198361",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: too, other, live, time."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_308ac4858acf",
+      "proof_score": 0.764,
+      "mass": 21.879,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_faf532fcfea0",
+      "name": "Really",
+      "summary": "Archive cluster around really: 52 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "really",
+        "cool",
+        "right",
+        "could",
+        "thought"
+      ],
+      "artifacts": [
+        {
+          "id": "art_82dfe23a22c0",
+          "title": "Really receipt from 2024-08-08",
+          "excerpt": "bro really picturing a pig reading Quine 🤨",
+          "source_document_id": "1821614143461585314",
+          "timestamp": "2024-08-08T18:27:10+00:00",
+          "url": "https://x.com/demiurgently/status/1821614143461585314",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: really, cool, right, could."
+        },
+        {
+          "id": "art_25989f9d5d8c",
+          "title": "Really receipt from 2023-12-12",
+          "excerpt": "babe i really want to but we can’t, it would raise  the indoor CO2 levels",
+          "source_document_id": "1734710337742553264",
+          "timestamp": "2023-12-12T23:02:28+00:00",
+          "url": "https://x.com/demiurgently/status/1734710337742553264",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: really, cool, right, could."
+        },
+        {
+          "id": "art_7c5bbf20d916",
+          "title": "Really receipt from 2023-07-21",
+          "excerpt": "\"why does everyone at Hogwarts not seem to care about how the magic actually works?? they're just content to use it without asking any deeper questions??\" -girl who spends 8+ hours a day programming but doesn't really know how a terminal actually works",
+          "source_document_id": "1682483970431229954",
+          "timestamp": "2023-07-21T20:13:32+00:00",
+          "url": "https://x.com/demiurgently/status/1682483970431229954",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: really, cool, right, could."
+        },
+        {
+          "id": "art_006e2da0f3e7",
+          "title": "Really receipt from 2022-12-28",
+          "excerpt": "my parents were nervous about taking me to a renn faire as a teenager because i was really into medieval history and they were afraid i wouldnt leave",
+          "source_document_id": "1608124081010012163",
+          "timestamp": "2022-12-28T15:33:53+00:00",
+          "url": "https://x.com/demiurgently/status/1608124081010012163",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: really, cool, right, could."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_744948e068a4",
+      "proof_score": 0.747,
+      "mass": 21.639,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_4090b5d2a3a3",
+      "name": "Thank",
+      "summary": "Archive cluster around thank: 71 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "thank",
+        "these",
+        "great",
+        "ulkar_aghayeva",
+        "hyperdiscogirl"
+      ],
+      "artifacts": [
+        {
+          "id": "art_e847886ca3f2",
+          "title": "Thank receipt from 2023-07-24",
+          "excerpt": "lovebird sighting in central park 👀🕊️🤍💍 \n\nthank you for all the sweetness these past few years, it’s an honor to build a beautiful life with you 🤍 https://t.co/2QwChrM7uo",
+          "source_document_id": "1683284930220924930",
+          "timestamp": "2023-07-24T01:16:15+00:00",
+          "url": "https://x.com/demiurgently/status/1683284930220924930",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: thank, these, great, ulkar_aghayeva."
+        },
+        {
+          "id": "art_0bef52c54569",
+          "title": "Thank receipt from 2024-02-05",
+          "excerpt": "abt to pull the trigger on a fancy gym membership and didn’t need convincing. but the sales guy giving the tour was so bad i almost bailed\n\n“this is the hot tub haha it breaks often but it’s running today thank god!”\n\n“um…it breaks often?”\n\n“😅😅no actually of course not!”",
+          "source_document_id": "1754320736062193968",
+          "timestamp": "2024-02-05T01:47:11+00:00",
+          "url": "https://x.com/demiurgently/status/1754320736062193968",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: thank, these, great, ulkar_aghayeva."
+        },
+        {
+          "id": "art_8dbd18e350bf",
+          "title": "Thank receipt from 2023-12-09",
+          "excerpt": "@mulholo thank you!",
+          "source_document_id": "1733547754897445277",
+          "timestamp": "2023-12-09T18:02:47+00:00",
+          "url": "https://x.com/demiurgently/status/1733547754897445277",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: thank, these, great, ulkar_aghayeva."
+        },
+        {
+          "id": "art_bcd49d4865b5",
+          "title": "Thank receipt from 2023-12-09",
+          "excerpt": "@geoffrey_yip !!! This is perfect thank you!",
+          "source_document_id": "1733575092410445896",
+          "timestamp": "2023-12-09T19:51:24+00:00",
+          "url": "https://x.com/demiurgently/status/1733575092410445896",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: thank, these, great, ulkar_aghayeva."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_6e0d30dd812d",
+      "proof_score": 0.778,
+      "mass": 18.233,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
